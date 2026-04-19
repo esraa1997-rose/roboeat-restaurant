@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — RoboEat</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">
+        <i class="fa fa-cutlery me-2"></i>RoboEat
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              <i class="fa fa-home me-1"></i>Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">
+              <i class="fa fa-info-circle me-1"></i>About Us
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="contact.html">
+              <i class="fa fa-envelope me-1"></i>Contact Us
+            </a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center text-light">
+          <span class="me-1"><i class="fa fa-phone"></i></span>
+          <span class="px-2 small">Call to place order: <strong>+1 800 ROBOEAT</strong></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <div class="bg-success text-white py-5 text-center contact-header">
+    <div class="container">
+      <h1 class="fw-bold"><i class="fa fa-envelope-o me-2"></i>Contact Us</h1>
+      <p class="lead text-white-75 mb-0">We'd love to hear from you. Send us a message and we'll get back to you shortly.</p>
+    </div>
+  </div>
+
+  <!-- ===== CONTACT CONTENT ===== -->
+  <div class="container my-5">
+    <div class="row g-5">
+
+      <!-- Contact Info -->
+      <div class="col-lg-4">
+        <h4 class="fw-bold mb-4">Get In Touch</h4>
+
+        <div class="d-flex mb-4">
+          <div class="contact-icon bg-success text-white rounded-circle me-3">
+            <i class="fa fa-map-marker"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold mb-1">Our Location</h6>
+            <p class="text-muted mb-0">123 Food Street<br>Toronto, Ontario, CA</p>
+          </div>
+        </div>
+
+        <div class="d-flex mb-4">
+          <div class="contact-icon bg-success text-white rounded-circle me-3">
+            <i class="fa fa-phone"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold mb-1">Phone Number</h6>
+            <p class="text-muted mb-0">+1 800 ROBOEAT<br>Available 7 days a week</p>
+          </div>
+        </div>
+
+        <div class="d-flex mb-4">
+          <div class="contact-icon bg-success text-white rounded-circle me-3">
+            <i class="fa fa-clock-o"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold mb-1">Opening Hours</h6>
+            <p class="text-muted mb-0">Mon–Thu: 11am – 10pm<br>Fri–Sun: 11am – 12am</p>
+          </div>
+        </div>
+
+        <div class="d-flex mb-4">
+          <div class="contact-icon bg-success text-white rounded-circle me-3">
+            <i class="fa fa-envelope"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold mb-1">Email</h6>
+            <p class="text-muted mb-0">info@roboeat.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-8">
+        <div class="card border-0 shadow-sm p-4">
+          <h4 class="fw-bold mb-4">Send Us a Message</h4>
+
+          <!-- Success Alert (hidden by default) -->
+          <div class="alert alert-success d-flex align-items-center mb-4" style="display: none !important;" role="alert"
+            id="success_message">
+            <i class="fa fa-check-circle me-2 fs-5"></i>
+            <div>
+              <strong>Message sent successfully!</strong> We'll get back to you within 24 hours.
+            </div>
+          </div>
+
+          <form id="submit_form" novalidate>
+            <div class="row g-3">
+
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Full Name <span class="text-danger">*</span></label>
+                <input type="text" name="name" class="form-control" placeholder="John Smith" required>
+                <div class="invalid-feedback">Please enter your full name.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Email Address <span class="text-danger">*</span></label>
+                <input type="email" name="email" class="form-control" placeholder="john@example.com" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Phone Number</label>
+                <input type="tel" name="phone" class="form-control" placeholder="+1 (555) 000-0000">
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Subject</label>
+                <select class="form-select" name="subject">
+                  <option value="" selected>Choose a subject...</option>
+                  <option value="reservation">Table Reservation</option>
+                  <option value="catering">Catering Inquiry</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label fw-semibold">Message <span class="text-danger">*</span></label>
+                <textarea class="form-control" name="message" rows="5"
+                  placeholder="Tell us how we can help you..." required></textarea>
+                <div class="invalid-feedback">Please enter your message.</div>
+              </div>
+
+              <div class="col-12 d-flex justify-content-between align-items-center">
+                <p class="text-muted small mb-0"><span class="text-danger">*</span> Required fields</p>
+                <button type="submit" class="btn btn-success px-4">
+                  <i class="fa fa-paper-plane me-2"></i>Send Message
+                </button>
+              </div>
+
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-success text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3 mb-md-0">
+          <h5 class="fw-bold"><i class="fa fa-cutlery me-2"></i>RoboEat</h5>
+          <p class="small text-white-50">Premium dining experience since 2021. Where every bite tells a story.</p>
+        </div>
+        <div class="col-md-4 mb-3 mb-md-0 text-md-center">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="index.html#menu" class="text-white text-decoration-none">Menu</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <h6 class="fw-bold">Contact</h6>
+          <p class="small text-white-50 mb-1"><i class="fa fa-phone me-1"></i> +1 800 ROBOEAT</p>
+          <p class="small text-white-50 mb-1"><i class="fa fa-envelope me-1"></i> info@roboeat.com</p>
+          <p class="small text-white-50"><i class="fa fa-map-marker me-1"></i> 123 Food Street, Toronto, CA</p>
+        </div>
+      </div>
+      <hr class="border-white-50 mt-3">
+      <div class="text-center">
+        <span class="small text-white-50">&copy; 2021 Robogarden Inc. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous">
+  </script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+    integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+  <script>
+    $(document).ready(function () {
+      $('#submit_form').on('submit', function (e) {
+        e.preventDefault();
+
+        var name = $('input[name="name"]').val().trim();
+        var email = $('input[name="email"]').val().trim();
+        var message = $('textarea[name="message"]').val().trim();
+
+        // Simple validation
+        if (!name || !email || !message) {
+          $(this).addClass('was-validated');
+          return;
+        }
+
+        // Show success message
+        $('#success_message').fadeIn().css('display', 'flex');
+
+        // Reset form
+        $(this).trigger('reset');
+        $(this).removeClass('was-validated');
+
+        // Hide success message after 5 seconds
+        setTimeout(function () {
+          $('#success_message').fadeOut();
+        }, 5000);
+
+        // Scroll to top of form
+        $('html, body').animate({
+          scrollTop: $('#success_message').offset().top - 100
+        }, 500);
+      });
+    });
+  </script>
+
+</body>
+
+</html>
